@@ -1,11 +1,11 @@
-# 🧠 AWS Lambda ETL Pipeline (Serverless Data Transformation)
+# AWS Lambda ETL Pipeline (Serverless Data Transformation)
 
 This project demonstrates a **serverless ETL (Extract, Transform, Load)** workflow using **AWS Lambda, Amazon S3, and Python**.  
 The pipeline automatically processes CSV files uploaded to an S3 bucket, applies data cleaning and transformation logic, and writes the processed output into a separate S3 directory.
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 This solution follows a fully serverless process:
 
@@ -15,7 +15,7 @@ This solution follows a fully serverless process:
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. Upload a raw CSV file to the `input/` folder of the S3 bucket.  
 2. An **S3 Event Trigger** automatically invokes the **AWS Lambda** function.  
@@ -28,9 +28,6 @@ This solution follows a fully serverless process:
    - Adds `created_at` timestamp
 5. The transformed CSV is saved to the `output/` folder using the same filename.
 
----
-
-## 🧮 Example Input File
 
 **File:** `test_lambda.csv` (placed in `input/`)
 
